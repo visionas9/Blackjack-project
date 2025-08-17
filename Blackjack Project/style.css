@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+}
+
+.main-container {
+  background-color: aqua;
+  text-align: center;
+  height: 1000px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", Arial,
+    sans-serif;
+  background-image: url(images/table.png);
+  background-size: cover;
+}
+
+.main-header {
+  padding: 20px;
+  font-size: 2em;
+  font-weight: bold;
+  color: goldenrod;
+}
+
+.main-text {
+  color: #ffffff;
+  font-style: italic;
+  font-weight: bold;
+  padding: 20px;
+}
+
+.cards-section {
+  color: #ffffff;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.sum-section {
+  color: #ffffff;
+  padding: 10px;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 35px;
+  color: #016f32;
+  width: 150px;
+  background-color: goldenrod;
+  padding: 5px 0 5px 0;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+}
+
+button::before {
+  background: linear-gradient(
+    0deg,
+    transparent,
+    transparent 30%,
+    rgba(0, 255, 255, 0.3)
+  );
+  transform: rotate(-45deg);
+  transition: all 0.5s ease;
+  opacity: 0;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+button:hover ::before {
+  opacity: 1;
+  transform: rotate(-45deg) translateY(100%);
+}
+
+p {
+  margin-top: 20px;
+  color: #ffffff;
+
+  font-weight: bold;
+}
